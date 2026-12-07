@@ -2,8 +2,9 @@
 using namespace std;
 
 int main() {
-    cout<<"hello github"<<endl;
-    cout<<"UPDATE";
-    cout<<"UPDATE 2";
+    string name;
+    cout<<"type a person name : ";
+    cin>>name;
+    cout<<"Hello "<<name<<" ,may you always be lucky ";
     return 0;
 }
