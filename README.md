@@ -1,0 +1,2 @@
+# NEWBIEProject
+still learning basic
