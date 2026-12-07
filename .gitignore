@@ -1,0 +1,10 @@
+# Compiled executable
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
