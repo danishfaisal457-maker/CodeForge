@@ -1,2 +1,2 @@
-# NEWBIEProject
-still learning basic
+# CodeForge
+still learning basic of c++ or other progamming language
