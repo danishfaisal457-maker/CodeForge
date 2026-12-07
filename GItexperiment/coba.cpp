@@ -2,6 +2,7 @@
 using namespace std;
 
 int main() {
-    cout<<"hello github";
+    cout<<"hello github"<<endl;
+    cout<<"UPDATE";
     return 0;
 }
