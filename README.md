@@ -1,3 +1,4 @@
 # CodeForge
-still learning basic of c++ in 1 year
+still learning basic of c++ 
+target : learn OOP and advance c++
 
