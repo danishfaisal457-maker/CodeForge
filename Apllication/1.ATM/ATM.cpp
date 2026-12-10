@@ -2,6 +2,7 @@
 #include <string>
 using namespace std;
 const string main_id="0987989";
+const int AdminFees=10;
 int main() {
     int Ballance=40000;
     int page=0;
@@ -45,8 +46,35 @@ int main() {
         cout<<"==== WITHDRAW MENU ====="<<endl;
         cout<<"1.Enter account id :  ";
         cin>>id;
-        cout<<"2.Enter transfer ammout : ";
+        cout<<"2.Enter transfer ammout : $";
         cin>>ammount;
+
+        // Data Update
+        if (ammount + AdminFees <= Ballance)
+{
+    Ballance = Ballance - ammount - AdminFees;
+    cout << "Transfer successful" << endl;
+    cout<<"Back to main menu(enter=0) :";
+        cin>>page;
+}
+else
+{
+    cout << "Insufficient balance" << endl;
+    cout<<"Back to main menu(enter=0) :";
+        cin>>page;
+}
+        
+        }
+
+        if (page==3)
+        {
+        cout<<"==== DEPOSIT MENU ====="<<endl;
+        cout<<"1.Enter the nominal : $";
+        cin>>ammount;
+        // data update
+        Ballance=Ballance+ammount;
+        cout<<"Deposit succesfull"<<endl;
+        cout<<"Your account ballance : $"<<Ballance<<endl;
         
         cout<<"Transfer succesfull"<<endl;
         cout<<"Back to main menu(enter=0) :";
