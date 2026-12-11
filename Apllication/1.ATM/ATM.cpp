@@ -50,6 +50,7 @@ int main() {
         cin>>ammount;
 
         // Data Update
+
         if (ammount + AdminFees <= Ballance)
 {
     Ballance = Ballance - ammount - AdminFees;
