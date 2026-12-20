@@ -8,7 +8,7 @@ int main() {
     float total;
     char choose='y';
     float average;
-
+   
    while (choose=='y'||choose=='Y'){
    
     do
